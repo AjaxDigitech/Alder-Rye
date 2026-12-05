@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Alder &amp; Rye — Wood-Fired Kitchen · Austin, Texas</title>
+    <meta
+      name="description"
+      content="Wood-fired American kitchen on South Congress in Austin. Texas beef, Gulf seafood and seasonal farm produce. Reserve a table."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ===== PHOTOS: swap any URL below. If a photo fails to load, the gradient behind it shows instead. ===== */
+      :root {
+        --img-hero: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80");
+        --img-story: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80");
+        --img-g1: url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80");
+        --img-g2: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80");
+        --img-g3: url("https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80");
+        --img-g4: url("https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1200&q=80");
+        --img-g6: url("https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1000&q=80");
+        --img-g5: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80");
+      }
+      :root {
+        --bg: #f4ede1;
+        --bg2: #ebe1d0;
+        --ink: #2a2118;
+        --mute: #6f6354;
+        --accent: #b4532a;
+        --dark: #1d1712;
+        --line: rgba(42, 33, 24, 0.18);
+        --serif: "Fraunces", Georgia, serif;
+        --sans: "DM Sans", system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 70px;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font: 400 16px/1.7 var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        font-weight: 300;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img {
+        max-width: 100%;
+      }
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--accent);
+        font-weight: 500;
+      }
+      .btn {
+        display: inline-block;
+        padding: 14px 30px;
+        background: var(--accent);
+        color: #fff;
+        font: 500 13px var(--sans);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        border: 0;
+        cursor: pointer;
+        transition: 0.25s;
+      }
+      .btn:hover {
+        filter: brightness(1.12);
+        transform: translateY(-2px);
+      }
+      .btn.ghost {
+        background: rgba(244, 237, 225, 0.06);
+        border: 1px solid rgba(244, 237, 225, 0.7);
+        backdrop-filter: blur(4px);
+      }
+      /* nav */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 30;
+        padding: calc(16px + env(safe-area-inset-top, 0px)) 0 16px;
+        transition: 0.35s;
+      }
+      nav.solid {
+        background: rgba(244, 237, 225, 0.97);
+        border-bottom: 1px solid var(--line);
+        padding-top: calc(10px + env(safe-area-inset-top, 0px));
+        padding-bottom: 10px;
+      }
+      nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .logo {
+        font: 500 24px var(--serif);
+        color: #f4ede1;
+      }
+      nav.solid .logo {
+        color: var(--ink);
+      }
+      .logo i {
+        color: #e9a074;
+        font-weight: 300;
+      }
+      nav ul {
+        display: flex;
+        gap: 32px;
+        list-style: none;
+        padding: 0;
+        font-size: 14px;
+        color: #f4ede1;
+      }
+      nav.solid ul {
+        color: var(--ink);
+      }
+      nav ul a {
+        position: relative;
+      }
+      nav ul a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 0;
+        height: 1px;
+        background: currentColor;
+        transition: 0.3s;
+      }
+      nav ul a:hover::after {
+        width: 100%;
+      }
+      /* hero */
+      .hero {
+        min-height: 100svh;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        color: #f4ede1;
+        overflow: hidden;
+        background: #1d1712;
+      }
+      .hero .bg {
+        position: absolute;
+        inset: 0;
+        background:
+          var(--img-hero) center/cover,
+          radial-gradient(ellipse at 70% 30%, #c0602f, #1d1712 70%);
+        animation: zoom 22s ease-out forwards;
+      }
+      @keyframes zoom {
+        from {
+          transform: scale(1.12);
+        }
+        to {
+          transform: scale(1);
+        }
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background:
+          linear-gradient(
+            180deg,
+            rgba(20, 13, 8, 0.55) 0,
+            rgba(20, 13, 8, 0.25) 35%,
+            rgba(20, 13, 8, 0.88) 100%
+          ),
+          linear-gradient(90deg, rgba(20, 13, 8, 0.6), transparent 65%);
+      }
+      .hero .wrap {
+        position: relative;
+        z-index: 2;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding-top: 120px;
+        padding-bottom: 70px;
+        width: 100%;
+      }
+      .hero h1 {
+        font-size: clamp(50px, 10vw, 128px);
+        max-width: 10ch;
+        margin: 20px 0 24px;
+        animation: up 1.2s 0.2s both;
+      }
+      .hero h1 em {
+        font-style: italic;
+        color: #e9a074;
+      }
+      .hero p {
+        max-width: 480px;
+        font-size: 18px;
+        opacity: 0.9;
+        margin-bottom: 34px;
+        animation: up 1.2s 0.4s both;
+      }
+      .hero .cta {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        animation: up 1.2s 0.6s both;
+      }
+      .hero .eyebrow {
+        color: #e9a074;
+        animation: up 1.2s both;
+      }
+      @keyframes up {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .info {
+        position: relative;
+        z-index: 2;
+        border-top: 1px solid rgba(244, 237, 225, 0.25);
+        background: rgba(20, 13, 8, 0.55);
+        backdrop-filter: blur(8px);
+      }
+      .info .wrap {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        font-size: 14px;
+      }
+      .info small {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #e9a074;
+      }
+      @media (max-width: 760px) {
+        nav ul {
+          display: none;
+        }
+        .info .wrap {
+          grid-template-columns: 1fr;
+          gap: 10px;
+        }
+        .info .wrap div:nth-child(3) {
+          display: none;
+        }
+        .hero .wrap {
+          padding-top: 100px;
+          padding-bottom: 50px;
+        }
+      }
+      /* sections */
+      section {
+        padding: 110px 0;
+      }
+      .story {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+      }
+      .story h2,
+      .head h2,
+      .visit h2 {
+        font-size: clamp(34px, 5vw, 56px);
+        margin: 14px 0 24px;
+      }
+      .story p {
+        color: var(--mute);
+      }
+      .story p + p {
+        margin-top: 16px;
+      }
+      .sig {
+        font: italic 300 24px var(--serif);
+        color: var(--ink) !important;
+        margin-top: 26px;
+      }
+      .ph {
+        background:
+          var(--img) center/cover,
+          linear-gradient(160deg, #8a3f1e, #2b1a10 70%);
+        position: relative;
+        display: flex;
+        align-items: flex-end;
+        padding: 18px;
+        color: #f4ede1;
+        font: italic 300 15px var(--serif);
+        transition: 0.6s;
+      }
+      .ph::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          transparent 55%,
+          rgba(0, 0, 0, 0.6)
+        );
+      }
+      .ph span {
+        position: relative;
+      }
+      .ph::after {
+        content: "";
+        position: absolute;
+        inset: 12px;
+        border: 1px solid rgba(244, 237, 225, 0.3);
+        pointer-events: none;
+      }
+      .story .ph {
+        aspect-ratio: 4/5;
+        --img: var(--img-story);
+      }
+      @media (max-width: 820px) {
+        .story {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        section {
+          padding: 76px 0;
+        }
+      }
+      .nums {
+        background: var(--dark);
+        color: #efe5d4;
+        padding: 56px 0;
+      }
+      .nums .wrap {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        text-align: center;
+      }
+      .nums b {
+        display: block;
+        font: 300 46px var(--serif);
+        color: #e9a074;
+      }
+      .nums span {
+        font-size: 12px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        opacity: 0.7;
+      }
+      @media (max-width: 700px) {
+        .nums .wrap {
+          grid-template-columns: 1fr 1fr;
+          gap: 34px;
+        }
+      }
+      /* menu */
+      .menu {
+        background: var(--bg2);
+      }
+      .head {
+        text-align: center;
+        margin-bottom: 46px;
+      }
+      .tabs {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        margin-bottom: 44px;
+        flex-wrap: wrap;
+      }
+      .tabs button {
+        background: none;
+        border: 0;
+        border-bottom: 1px solid transparent;
+        padding: 8px 16px;
+        font: 400 13px var(--sans);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--mute);
+        cursor: pointer;
+      }
+      .tabs button.on {
+        color: var(--ink);
+        border-color: var(--accent);
+      }
+      .panel {
+        display: none;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .panel.on {
+        display: block;
+        animation: up 0.6s both;
+      }
+      .item {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 14px;
+        align-items: baseline;
+        padding: 19px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .item h3 {
+        font-size: 22px;
+        font-weight: 500;
+      }
+      .item .dots {
+        flex: 1;
+        border-bottom: 1px dotted var(--mute);
+        opacity: 0.5;
+        transform: translateY(-4px);
+        min-width: 16px;
+      }
+      .item .p {
+        font: 500 18px var(--serif);
+      }
+      .item p {
+        flex-basis: 100%;
+        font-size: 14.5px;
+        color: var(--mute);
+        order: 5;
+      }
+      .tag {
+        font: 500 10px var(--sans);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent);
+        border: 1px solid var(--accent);
+        padding: 1px 6px;
+        transform: translateY(-3px);
+      }
+      .note {
+        text-align: center;
+        font-size: 13px;
+        color: var(--mute);
+        margin-top: 30px;
+      }
+      /* gallery */
+      .gal {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      .gal .ph {
+        aspect-ratio: 4/3;
+      }
+      .gal .ph:nth-child(1) {
+        --img: var(--img-g1);
+      }
+      .gal .ph:nth-child(2) {
+        --img: var(--img-g2);
+      }
+      .gal .ph:nth-child(3) {
+        --img: var(--img-g3);
+      }
+      .gal .ph:nth-child(4) {
+        --img: var(--img-g4);
+      }
+      .gal .ph:nth-child(5) {
+        --img: var(--img-g5);
+      }
+      .gal .ph:nth-child(6) {
+        --img: var(--img-g6);
+      }
+      .gal .ph:hover {
+        filter: brightness(1.12);
+      }
+      @media (max-width: 760px) {
+        .gal {
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .gal .ph {
+          aspect-ratio: 1/1;
+        }
+      }
+      .quote {
+        background: var(--dark);
+        color: #efe5d4;
+        text-align: center;
+      }
+      .quote blockquote {
+        font: italic 300 clamp(24px, 3.8vw, 38px)/1.35 var(--serif);
+        max-width: 820px;
+        margin: 0 auto 22px;
+      }
+      .quote cite {
+        font-size: 12px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        opacity: 0.65;
+        font-style: normal;
+      }
+      /* visit */
+      .visit {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+      }
+      @media (max-width: 820px) {
+        .visit {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+      }
+      .hours {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 26px;
+      }
+      .hours li {
+        display: flex;
+        justify-content: space-between;
+        padding: 11px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+      }
+      .hours li span:last-child {
+        color: var(--mute);
+      }
+      form {
+        display: grid;
+        gap: 14px;
+        background: var(--bg2);
+        padding: 34px;
+        border: 1px solid var(--line);
+      }
+      form h3 {
+        font-size: 28px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      @media (max-width: 480px) {
+        .row {
+          grid-template-columns: 1fr;
+        }
+        form {
+          padding: 24px;
+        }
+      }
+      label {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--mute);
+        display: grid;
+        gap: 6px;
+      }
+      input,
+      select {
+        padding: 12px 13px;
+        border: 1px solid var(--line);
+        background: var(--bg);
+        color: var(--ink);
+        font: 400 16px var(--sans);
+        border-radius: 0;
+        width: 100%;
+      }
+      input:focus,
+      select:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: -1px;
+      }
+      .ok {
+        display: none;
+        text-align: center;
+        padding: 30px 0;
+      }
+      footer {
+        background: var(--dark);
+        color: #efe5d4;
+        padding: 60px 0 90px;
+        font-size: 14px;
+      }
+      footer .wrap {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+      footer .logo {
+        color: #efe5d4;
+        font-size: 28px;
+      }
+      footer p {
+        opacity: 0.65;
+        margin-top: 6px;
+      }
+      footer small {
+        display: block;
+        width: 100%;
+        opacity: 0.45;
+        border-top: 1px solid rgba(239, 229, 212, 0.15);
+        padding-top: 22px;
+        font-size: 12px;
+      }
+      .bar {
+        display: none;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 30;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        background: var(--dark);
+        border-top: 1px solid rgba(244, 237, 225, 0.2);
+      }
+      .bar a {
+        flex: 1;
+        text-align: center;
+        padding: 15px;
+        font: 500 12px var(--sans);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #f4ede1;
+      }
+      .bar a + a {
+        background: var(--accent);
+      }
+      @media (max-width: 760px) {
+        .bar {
+          display: flex;
+        }
+      }
+      .rise {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .rise.in {
+        opacity: 1;
+        transform: none;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rise {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        .hero .bg,
+        .hero h1,
+        .hero p,
+        .hero .cta {
+          animation: none;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav id="nav">
+      <div class="wrap">
+        <a class="logo" href="#top">Alder <i>&amp;</i> Rye</a>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a class="btn" href="#reserve" style="padding: 10px 20px">Reserve</a>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="bg"></div>
+      <div class="wrap">
+        <span class="eyebrow">Wood-fired kitchen · South Congress, Austin</span>
+        <h1>Supper, the slow <em>way.</em></h1>
+        <p>
+          Everything we cook touches fire. Texas beef, Gulf fish and whatever
+          the farms down the road couldn’t stop growing this week.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#reserve">Book a Table</a
+          ><a class="btn ghost" href="#menu">See the Menu</a>
+        </div>
+      </div>
+      <div class="info">
+        <div class="wrap">
+          <div><small>Tonight</small>Open 5 – 10 pm</div>
+          <div><small>Find us</small>1420 S Congress Ave, Austin</div>
+          <div><small>Guests say</small>★ 4.9 on Google</div>
+        </div>
+      </div>
+    </header>
+
+    <section id="story">
+      <div class="wrap story">
+        <div class="rise">
+          <span class="eyebrow">Our Story</span>
+          <h2>Two cooks, one stubborn oak fire.</h2>
+          <p>
+            We opened Alder &amp; Rye in a converted auto shop with a borrowed
+            grill and a lot of opinions. Daniel grew up cooking brisket for
+            church fundraisers in Lockhart; Maria trained in Oaxaca and never
+            forgave a bland sauce.
+          </p>
+          <p>
+            Ten years later we still buy from the same ranchers, still split the
+            oak ourselves, and still believe a good dinner shouldn’t feel like a
+            performance. Come hungry. Stay late.
+          </p>
+          <p class="sig">— Daniel &amp; Maria Reyes</p>
+        </div>
+        <div
+          class="ph rise"
+          role="img"
+          aria-label="The dining room at Alder and Rye"
+        >
+          <span>The dining room, 7 pm</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="nums">
+      <div class="wrap">
+        <div><b>10</b><span>Years on the fire</span></div>
+        <div><b>14</b><span>Local farms</span></div>
+        <div><b>4.9</b><span>Guest rating</span></div>
+        <div><b>72</b><span>Seats, no bad ones</span></div>
+      </div>
+    </div>
+
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">The Menu</span>
+          <h2>What’s on the fire tonight</h2>
+        </div>
+        <div class="tabs">
+          <button class="on" data-t="a">Starters</button
+          ><button data-t="b">From the Hearth</button
+          ><button data-t="c">Sides</button><button data-t="d">Sweets</button
+          ><button data-t="e">Drinks</button>
+        </div>
+        <div class="panel on" id="a">
+          <div class="item">
+            <h3>Charred Hill Country Peaches</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">16</span>
+            <p>
+              Burrata, pickled shallot, smoked pecans, Dripping Springs honey.
+            </p>
+          </div>
+          <div class="item">
+            <h3>Oak-Grilled Oysters</h3>
+            <span class="dots"></span><span class="p">22</span>
+            <p>
+              Half dozen Gulf oysters, chile butter, lime, grilled sourdough.
+            </p>
+          </div>
+          <div class="item">
+            <h3>Brisket Tostada</h3>
+            <span class="dots"></span><span class="p">15</span>
+            <p>Fourteen-hour brisket, black beans, salsa macha, cotija.</p>
+          </div>
+          <div class="item">
+            <h3>Smoked Jalapeño Cornbread</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">12</span>
+            <p>Cast-iron skillet, whipped honey butter, flaky salt.</p>
+          </div>
+          <div class="item">
+            <h3>Wedge, Texas Style</h3>
+            <span class="dots"></span><span class="p">14</span>
+            <p>
+              Baby iceberg, smoked bacon, buttermilk blue, pickled red onion.
+            </p>
+          </div>
+          <div class="item">
+            <h3>Gulf Shrimp &amp; Grits</h3>
+            <span class="dots"></span><span class="p">19</span>
+            <p>Anson Mills grits, andouille, charred scallion, pan sauce.</p>
+          </div>
+        </div>
+        <div class="panel" id="b">
+          <div class="item">
+            <h3>Bone-In Ribeye, 22 oz</h3>
+            <span class="dots"></span><span class="p">68</span>
+            <p>
+              Texas Wagyu cross, bone marrow butter, charred onions. Made for
+              two, or one ambitious one.
+            </p>
+          </div>
+          <div class="item">
+            <h3>Filet Mignon, 8 oz</h3>
+            <span class="dots"></span><span class="p">56</span>
+            <p>Center cut, peppercorn crust, red wine jus, roasted garlic.</p>
+          </div>
+          <div class="item">
+            <h3>Whole Gulf Snapper</h3>
+            <span class="dots"></span><span class="p">44</span>
+            <p>
+              Roasted over coals, salsa verde, blistered tomatoes, warm
+              tortillas.
+            </p>
+          </div>
+          <div class="item">
+            <h3>Fire-Roasted Half Chicken</h3>
+            <span class="dots"></span><span class="p">34</span>
+            <p>Buttermilk brine, ancho glaze, cornbread panzanella.</p>
+          </div>
+          <div class="item">
+            <h3>Smoked Pork Chop</h3>
+            <span class="dots"></span><span class="p">38</span>
+            <p>Double-cut Berkshire, peach mostarda, collard greens.</p>
+          </div>
+          <div class="item">
+            <h3>Hearth Mushrooms</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">29</span>
+            <p>Oyster and king trumpet, polenta, soft egg, aged Gouda.</p>
+          </div>
+          <div class="item">
+            <h3>The Alder Burger</h3>
+            <span class="dots"></span><span class="p">21</span>
+            <p>
+              Double chuck patty, white cheddar, onion jam, hand-cut fries.
+              Lunch-style, served all night.
+            </p>
+          </div>
+        </div>
+        <div class="panel" id="c">
+          <div class="item">
+            <h3>Duck-Fat Fries</h3>
+            <span class="dots"></span><span class="p">10</span>
+            <p>Rosemary, garlic, smoked paprika aioli.</p>
+          </div>
+          <div class="item">
+            <h3>Elote-Style Corn</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">9</span>
+            <p>Charred cob, lime crema, chile, cotija.</p>
+          </div>
+          <div class="item">
+            <h3>Creamed Spinach</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">10</span>
+            <p>Gruyère, nutmeg, toasted breadcrumbs.</p>
+          </div>
+          <div class="item">
+            <h3>Smoked Mac &amp; Cheese</h3>
+            <span class="dots"></span><span class="p">12</span>
+            <p>Three cheeses, oak-smoked, crunchy top.</p>
+          </div>
+        </div>
+        <div class="panel" id="d">
+          <div class="item">
+            <h3>Burnt Honey Pot de Crème</h3>
+            <span class="dots"></span><span class="p">11</span>
+            <p>Salted shortbread, whipped crème fraîche.</p>
+          </div>
+          <div class="item">
+            <h3>Pecan Skillet Cookie</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">12</span>
+            <p>Baked to order, bourbon caramel, vanilla bean ice cream.</p>
+          </div>
+          <div class="item">
+            <h3>Texas Peach Cobbler</h3>
+            <span class="tag">V</span><span class="dots"></span
+            ><span class="p">11</span>
+            <p>Brown butter crumble, buttermilk ice cream.</p>
+          </div>
+          <div class="item">
+            <h3>Mexican Chocolate Torte</h3>
+            <span class="dots"></span><span class="p">12</span>
+            <p>Cinnamon, espresso cream, toasted pepitas. Gluten free.</p>
+          </div>
+        </div>
+        <div class="panel" id="e">
+          <div class="item">
+            <h3>Smoked Old Fashioned</h3>
+            <span class="dots"></span><span class="p">16</span>
+            <p>Texas bourbon, demerara, orange bitters, hickory smoke.</p>
+          </div>
+          <div class="item">
+            <h3>Alder Margarita</h3>
+            <span class="dots"></span><span class="p">14</span>
+            <p>Blanco tequila, grilled lime, agave, smoked salt rim.</p>
+          </div>
+          <div class="item">
+            <h3>Rye Manhattan</h3>
+            <span class="dots"></span><span class="p">15</span>
+            <p>High-rye whiskey, sweet vermouth, amarena cherry.</p>
+          </div>
+          <div class="item">
+            <h3>Texas Craft Beer</h3>
+            <span class="dots"></span><span class="p">8</span>
+            <p>Six local taps, rotating. Ask your server what just arrived.</p>
+          </div>
+          <div class="item">
+            <h3>Wines by the Glass</h3>
+            <span class="dots"></span><span class="p">12–19</span>
+            <p>Hill Country reds, Oregon pinot, a very good Albariño.</p>
+          </div>
+        </div>
+        <p class="note">
+          V = vegetarian. Menu changes with the seasons. Tell us about any
+          allergies and we’ll take care of you.
+        </p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Inside the Room</span>
+          <h2>Warm light, loud laughter</h2>
+        </div>
+        <div class="gal">
+          <div class="ph"><span>Oak-fired ribeye</span></div>
+          <div class="ph"><span>Dining room</span></div>
+          <div class="ph"><span>Smoked Old Fashioned</span></div>
+          <div class="ph"><span>The bar, 9 pm</span></div>
+          <div class="ph"><span>Today’s plate</span></div>
+          <div class="ph"><span>Supper for two</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap rise">
+        <blockquote>
+          “We came for the steak and stayed for two hours because nobody rushed
+          us. Best anniversary dinner we’ve had in Austin.”
+        </blockquote>
+        <cite>Jennifer &amp; Mark T. · Google review</cite>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <div class="rise">
+          <span class="eyebrow">Come Visit</span>
+          <h2>1420 S Congress Ave, Austin, TX</h2>
+          <ul class="hours">
+            <li><span>Mon – Thu</span><span>5:00 – 10:00 pm</span></li>
+            <li><span>Fri – Sat</span><span>5:00 – 11:30 pm</span></li>
+            <li><span>Sunday Supper</span><span>4:00 – 9:00 pm</span></li>
+          </ul>
+          <p style="color: var(--mute); margin-bottom: 22px">
+            Private dining for up to 28 guests. Free valet Thursday–Saturday.
+          </p>
+          <a class="btn" href="tel:5125550142">Call (512) 555-0142</a>
+        </div>
+        <form id="reserve" class="rise">
+          <div id="fields" style="display: grid; gap: 14px">
+            <h3>Reserve a table</h3>
+            <label
+              >Name<input required placeholder="Your name" autocomplete="name"
+            /></label>
+            <div class="row">
+              <label>Date<input type="date" required /></label
+              ><label
+                >Guests<select>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6+</option>
+                </select></label
+              >
+            </div>
+            <div class="row">
+              <label
+                >Time<select>
+                  <option>5:30 pm</option>
+                  <option>6:30 pm</option>
+                  <option>7:30 pm</option>
+                  <option>8:30 pm</option>
+                </select></label
+              ><label
+                >Phone<input
+                  type="tel"
+                  required
+                  placeholder="(512) 555-0100"
+                  autocomplete="tel"
+              /></label>
+            </div>
+            <button class="btn" type="submit">Request Table</button>
+          </div>
+          <div class="ok" id="ok">
+            <h3>Thank you, we’ve got you.</h3>
+            <p style="color: var(--mute)">
+              A host will confirm by text within the hour.
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div>
+          <a class="logo" href="#top">Alder &amp; Rye</a>
+          <p>Wood-fired kitchen · Austin, Texas</p>
+        </div>
+        <div>
+          <p>Instagram · Facebook · OpenTable</p>
+          <p>hello@alderandrye.com</p>
+        </div>
+        <small
+          >© 2026 Alder &amp; Rye. Demo concept for portfolio purposes.
+          Photography via Unsplash.</small
+        >
+      </div>
+    </footer>
+    <div class="bar">
+      <a href="tel:5125550142">Call</a><a href="#reserve">Reserve</a>
+    </div>
+
+    <script>
+      const nav = document.getElementById("nav"),
+        sc = () => nav.classList.toggle("solid", scrollY > 60);
+      sc();
+      addEventListener("scroll", sc, { passive: true });
+      document.querySelectorAll(".tabs button").forEach(
+        (b) =>
+          (b.onclick = () => {
+            document
+              .querySelectorAll(".tabs button,.panel")
+              .forEach((x) => x.classList.remove("on"));
+            b.classList.add("on");
+            document.getElementById(b.dataset.t).classList.add("on");
+          }),
+      );
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          }),
+        { threshold: 0.15 },
+      );
+      document.querySelectorAll(".rise").forEach((el) => io.observe(el));
+      document.getElementById("reserve").onsubmit = (e) => {
+        e.preventDefault();
+        document.getElementById("fields").style.display = "none";
+        document.getElementById("ok").style.display = "block";
+      };
+    </script>
+  </body>
+</html>
